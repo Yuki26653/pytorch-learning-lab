@@ -39,20 +39,14 @@ This folder records my step-by-step understanding of that process.
 ```text
 01-dataset-basics/
 ├── my_dataset.py
-├── dataset_demo.py
-└── dataset/
-    └── train/
-        ├── ants_image/
-        │   ├── *.jpg
-        └── bees_image/
-            ├── *.jpg
+└── dataset_demo.py
+ 
 
 - `my_dataset.py` contains the `MyData` class that inherits from `Dataset`
   and defines how images and labels are loaded.
 - `dataset_demo.py` is a minimal script that loads one sample and displays it,
   mainly for debugging paths and indexing.
-- `dataset/train/` follows a folder-per-class layout, where the folder name
-  itself is used as the label.
+- `dataset` this file is too large and need to be downloaded via link: https://pan.quark.cn/s/e4c425fc4c0d/
 
 Only a small subset of images is needed here. The goal is to verify correctness,
 not to train a model yet.
